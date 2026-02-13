@@ -1,0 +1,6 @@
+# This is where you configure your tooling that TKO! should manage.
+
+# If you're using an existing toolchain manager, configure this option and TKO! will automatically handle
+# compatibility. Valid options include `foreman`, `aftman`, and `rokit`. When using compatibility mode,
+# you should only specify tooling in that manager's configuration file for consistency.
+# compatibility_mode = "rokit"
